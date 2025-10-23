@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "isRoot": true,
+  "tools": {
+    "questpdf.previewer": {
+      "version": "2022.12.3",
+      "commands": [
+        "questpdf-previewer"
+      ],
+      "rollForward": false
+    }
+  }
+}
